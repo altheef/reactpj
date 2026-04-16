@@ -1,0 +1,66 @@
+body {
+  background: #f4f8f6;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-stat {
+  background: #f4f8f6;
+  border: 1px solid #d9e5de;
+  border-radius: 8px;
+  flex: 1;
+  padding: 18px;
+}
+
+.mui-skills-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.skill-panel {
+  background: #f8fbf9;
+  border: 1px solid #d9e5de;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.skill-icon {
+  align-items: center;
+  background: #e3f1eb;
+  border-radius: 8px;
+  color: #1f7a5a;
+  display: flex;
+  height: 42px;
+  justify-content: center;
+  width: 42px;
+}
+
+.like-display {
+  align-items: center;
+  background: #fff3f1;
+  border: 1px solid #f0c4bc;
+  border-radius: 8px;
+  color: #c44633;
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  min-width: 170px;
+  padding: 22px 28px;
+}
+
+@media (max-width: 900px) {
+  .mui-skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .mui-skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
